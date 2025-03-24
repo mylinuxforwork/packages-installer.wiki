@@ -122,6 +122,8 @@ $HOME/.local/bin/packages-installer -s $HOME/PackagesInstaller com.stephan.mypac
 
 This will start the installer and will copy your configuration into the folder $HOME/.local/share/com.ml4w.packagesinstaller/pkginst/ for execution.
 
+You can test your configuration on different linux distributions by providing your package on a web server or Git repository.
+
 ## Installation Log
 
 A installation log file will be created for every installation package in $HOME/.local/share/com.ml4w.packagesinstaller/pkginst/installationpackage/log
