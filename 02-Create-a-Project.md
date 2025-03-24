@@ -10,7 +10,7 @@ Rename the new project folder that describes your installer, e.g. com.stephan.my
 
 Open your project folder and then the pkginst folder.
 
-## Describe your project
+## Installer Description
 
 Open the file config.json and overwrite the existing sample values with your project specifications:
 ```
@@ -30,4 +30,62 @@ Open the file config.json and overwrite the existing sample values with your pro
 ```
 The managers array should include all package managers that you support with your installation script.
  
+## Define the Packages
 
+Open the packages.json file in your text editor.
+```
+{
+    "packages":[
+        {
+            "package":"package1"
+        },
+        {
+            "package":"package2",
+            "test":"package2"
+        },
+        {
+            "package":"packagecustom"
+        }
+    ],
+    "options":[
+        {
+            "name": "Option1",
+            "packages":[
+                {
+                    "package":"package4",
+                    "test":"package4"
+                },
+                {
+                    "package":"package5"
+                }
+            ]
+        }   
+    ]
+}
+```
+Define in the packages array all packages that the script should install. Replace package1 e.g. with kitty if you want to install the package kitty.
+
+If you want to test that the command kitty is available after installing the package, add "test":"kitty" below.
+```
+        {
+            "package":"kitty",
+            "test":"kitty"
+        },
+```
+The installer script will try to use the identified package manager to install kitty, e.g. sudo pacman -S kitty on Arch Linux.
+
+## Custom Installation scripts
+
+It's possible that the installation of a package differs between supported package managers.
+
+In such a case, you can add a file named with the package in the related package manager folder, e.g. cliphist for dnf.
+
+```
+_addCoprRepository "wef/cliphist"
+_installPackage "cliphist"
+```
+The script is using two functions included in the installation script.
+
+_addCoprRepository "wef/cliphist" will all a copr repository.
+
+_installPackage "cliphist" Will install the package cliphist afterwards.
