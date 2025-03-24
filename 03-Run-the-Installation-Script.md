@@ -20,7 +20,6 @@ Options:
   -p, --packagemanager PACKAGEMANAGER Choose between apt, dnf, pacman, zypper
   -a, --aurhelper AURHELPER           Define the Aur Helper in case of pacman for Arch based distributions
   -i, --installed                     Shows all main packages that will be installed
-  -i, --installed                     Shows all main packages that will be installed
   -y, --assumeyes                     Assume yes for all confirmation dialogs
   -h, --help                          Display this help message
 
