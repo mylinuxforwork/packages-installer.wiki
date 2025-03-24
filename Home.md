@@ -19,6 +19,4 @@ The following package managers are currently supported:
 
 Is your package manager currently not supported, your can export a list of packages from the configuration and suggest to install the packages manually.
 
-You can find more information in the Wiki. https://github.com/mylinuxforwork/packages-installer/wiki
-
 > The Packages Installer Editor will support you with an UI to create your installation configurations even faster. The Packages Installer Editor is currently in development and a first BETA will be available soon.
