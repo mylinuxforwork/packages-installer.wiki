@@ -89,3 +89,46 @@ The script is using two functions included in the installation script.
 _addCoprRepository "wef/cliphist" will all a copr repository.
 
 _installPackage "cliphist" Will install the package cliphist afterwards.
+
+## Installing Flatpaks
+
+The Packages Installer comes with predefined functions to support several scenerios to install Flatpaks. Flatpaks are by default platform independent and are therefore good candidates for a multi-platform installation script.
+
+If you want to add a flatpak to your package list, add e.g
+```
+                {
+                    "package":"org.mozilla.firefox",
+                    "type":"flatpak"
+                },
+```
+
+This will install firefox from flathub with 
+```
+flatpak install flathub "org.mozilla.firefox"
+```
+
+If you want to install a remote hosted flatpak file, you need to create a custom installation file in the flatpak folder with the name of the flatpak id and add the following function (for the com.ml4w.welcome ML4W Dotfiles Welcome App)
+
+```
+_installFlatpakRemote "$pkg" "https://github.com/mylinuxforwork/dotfiles-welcome/releases/latest/download/$pkg.flatpak"
+```
+$pkg will be replaced with the flatpak id com.ml4w.welcome. The second parameter is the download link of the flatopk package.
+
+## Run your configuration
+
+You can run your configuration locally with
+
+$HOME/.local/bin/packages-installer -s $HOME/PackagesInstaller com.stephan.mypackages
+
+This will start the installer and will copy your configuration into the folder $HOME/.local/share/com.ml4w.packagesinstaller/pkginst/ for execution.
+
+## Installation Log
+
+A installation log file will be created for every installation package in $HOME/.local/share/com.ml4w.packagesinstaller/pkginst/installationpackage/log
+
+
+
+
+
+
+
