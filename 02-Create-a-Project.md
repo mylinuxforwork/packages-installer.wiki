@@ -113,3 +113,13 @@ If you want to install a remote hosted flatpak file, you need to create a custom
 _installFlatpakRemote "$pkg" "https://github.com/mylinuxforwork/dotfiles-welcome/releases/latest/download/$pkg.flatpak"
 ```
 $pkg will be replaced with the flatpak id com.ml4w.welcome. The second parameter is the download link of the flatopk package.
+
+## Create your own Templates
+
+You can customize the layout of the installer welcome message and sub headlines.
+
+Create a folder templates in your pkginst folder and copy the one or both files from here into the new folder:
+
+https://github.com/mylinuxforwork/packages-installer/tree/main/share/com.ml4w.packagesinstaller/lib/templates
+
+The customize the files to your personal needs.
