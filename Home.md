@@ -2,7 +2,7 @@ Create an enhanced and multiplatform installation script for your favorite packa
 
 The packages-installer script will detect automatically your available Linux package manager and will install the packages with the package manager or with a custom installation command.
 
-![image](https://github.com/user-attachments/assets/a2cb7a19-002f-483e-b09f-0335272df1a5)
+![image](https://github.com/user-attachments/assets/b5e8cb33-4e9b-4628-886f-9743f7652b2b)
 
 In addition, you can offer an optional set of packages where the user can choose from, e.g. browsers, terminals, file managers, etc.
 
